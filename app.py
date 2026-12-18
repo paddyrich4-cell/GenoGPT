@@ -92,7 +92,8 @@ def generate_thought(start_word=None):
 
     served_history.clear()
     return sentence
-    @app.route("/chat", methods=["POST"])
+
+@app.route("/chat", methods=["POST"])
 def chat():
     global last_reply
     user_msg = request.json.get("message", "").strip()
